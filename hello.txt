@@ -2,3 +2,5 @@ Git is a version control system.
 It helps track changes in code.
 Multiple developers can work together.
 It makes collaboration easy.
+Branches help develop features separately.
+Git keeps project history safe.
